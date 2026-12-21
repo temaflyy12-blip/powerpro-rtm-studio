@@ -15,7 +15,8 @@ function createWindow() {
     }
   });
 
-  win.loadFile(path.join(__dirname, 'index.html'));
+win.loadURL('https://temaflyy12-blip.github.io/powerpro-rtm-studio/');
+
 }
 
 app.whenReady().then(() => {
